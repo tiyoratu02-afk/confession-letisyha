@@ -1,0 +1,85 @@
+<!DOCTYPE html>
+<html lang="id">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>Confession untuk Letisyha 💌</title>
+
+  <style>
+    body {
+      margin: 0;
+      min-height: 100vh;
+      display: flex;
+      justify-content: center;
+      align-items: center;
+      background: linear-gradient(135deg, #ffd6e7, #e8d9ff);
+      font-family: Arial, sans-serif;
+      text-align: center;
+    }
+
+    .card {
+      width: 85%;
+      max-width: 400px;
+      padding: 30px;
+      background: white;
+      border-radius: 25px;
+      box-shadow: 0 10px 30px rgba(0,0,0,0.15);
+    }
+
+    h1 {
+      color: #ff5c9a;
+    }
+
+    p {
+      color: #555;
+      line-height: 1.7;
+    }
+
+    button {
+      border: none;
+      padding: 13px 25px;
+      border-radius: 30px;
+      background: #ff6fa8;
+      color: white;
+      font-size: 16px;
+      cursor: pointer;
+    }
+
+    #message {
+      display: none;
+      margin-top: 20px;
+      color: #ff4f91;
+      font-weight: bold;
+    }
+  </style>
+</head>
+
+<body>
+
+  <div class="card">
+    <h1>Untuk Letisyha 💌</h1>
+
+    <p>
+      Hai Letisyha 👋<br><br>
+      Ada sesuatu yang sebenarnya ingin aku sampaikan...
+      tapi aku lebih berani menyampaikannya lewat halaman kecil ini.
+    </p>
+
+    <button onclick="showMessage()">Klik di sini 💗</button>
+
+    <p id="message">
+      Aku cuma mau bilang...<br><br>
+      kamu itu seseorang yang spesial buat aku. 🥹❤️
+      <br><br>
+      Semoga kamu senyum setelah membaca ini.
+    </p>
+  </div>
+
+  <script>
+    function showMessage() {
+      document.getElementById("message").style.display = "block";
+    }
+  </script>
+
+</body>
+</html>
